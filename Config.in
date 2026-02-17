@@ -1,0 +1,5 @@
+menu "RPI4 Robot Options"
+
+    source "$BR2_EXTERNAL_RPI4_ROBOT_PATH/package/studybuddy_app/Config.in"
+
+endmenu
